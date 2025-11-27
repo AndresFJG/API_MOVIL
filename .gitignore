@@ -1,0 +1,43 @@
+# Archivos grandes y carpetas no deseadas
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.lnk
+*.url
+desktop.ini
+Thumbs.db
+
+# Carpetas del escritorio
+Proyectos/
+Juegos/
+ActivityImages-main/
+ActivityImages-main.zip
+Axtral-SEASONAX2/
+FC-4KIDS/
+InversionesPro-backup/
+InversionesPro-main/
+Tarea_Tienda/
+Trabajo_Android/
+
+# Backend - Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.log
+
+# Frontend - Android/Gradle
+frontend/.gradle/
+frontend/build/
+frontend/app/build/
+frontend/local.properties
+frontend/.idea/
+frontend/*.iml
+frontend/app/*.iml
+frontend/captures/
+frontend/.externalNativeBuild/
+frontend/.cxx/
+
+# General
+.DS_Store
+*.log
+*.tmp
